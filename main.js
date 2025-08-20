@@ -42,7 +42,7 @@ console.log(nombreProductosMenosde100);
 // Incluye alguno de los métodos faltantes (reduce, some, every, includes, etc.) con algún 
 // caso de uso en este ejemplo, usa tu creatividad.
 
-//Evaluar se todos los productos están disponibles.
+//Evaluar si todos los productos están disponibles.
 if (productos.every((producto) => {return producto.disponible === true})) {
     console.log("Todos los productos están disponibles")
 }    else{
